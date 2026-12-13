@@ -1,4 +1,4 @@
-name: Build Chunk-Mirror
+name: Build ChunkMirror
 
 on:
   push:
